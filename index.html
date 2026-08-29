@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>TaskFlow — To-Do List</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header><div><p class="eyebrow">JAVASCRIPT LOGIC</p><h1>TaskFlow</h1><p class="sub">A simple, fast task manager that remembers your work.</p></div><button id="clearCompleted" class="ghost">Clear completed</button></header>
+<section class="stats"><div><strong id="totalCount">0</strong><span>Total</span></div><div><strong id="activeCount">0</strong><span>Active</span></div><div><strong id="doneCount">0</strong><span>Completed</span></div></section>
+<form id="taskForm" class="add"><input id="taskInput" type="text" maxlength="120" placeholder="What needs to be done?" autocomplete="off" required><button>Add task</button></form>
+<nav class="filters" aria-label="Task filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="active">Active</button><button class="filter" data-filter="completed">Completed</button></nav>
+<ul id="taskList" class="task-list"></ul>
+<div id="empty" class="empty"><div class="check">✓</div><h2 id="emptyTitle">No tasks yet</h2><p id="emptyText">Add your first task above and get started.</p></div>
+<footer>Saved automatically in your browser • <span id="saveStatus">Ready</span></footer>
+</div><script src="script.js"></script>
+</body></html>
